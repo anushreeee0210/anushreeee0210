@@ -1,23 +1,22 @@
 <h1 align="center">Hi 👋, aI'm Anushree Pandey</h1>
 <h3 align="center">A passionate MERN stack developer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rajan21252125&label=Profile%20views&color=0e75b6&style=flat" alt="rajan21252125" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=anushreeee0210&label=Profile%20views&color=0e75b6&style=flat" alt="anushreeee0210" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rajan21252125" alt="rajan21252125" /></a> </p>
 
 - 🌱 I’m currently learning **Machine Learning**
 
-- 👨‍💻 All of my projects are available at [PORTFOLIO](https://rajan-gupta.dev/)
+<!-- - 👨‍💻 All of my projects are available at [PORTFOLIO](https://) -->
 
 - 📫 How to reach me **i.anushreepandeyy@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/rajan-gupta-141991215" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajan-gupta-141991215" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/rajan2125" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="rajan2125" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/stranger2125" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="stranger2125" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/grajan408" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="grajan408" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/grajabbxa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="grajabbxa" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/anushreepandeyy" target="blank"><img align="center" src="https://raw.githubusercontent.com/anushreepandeyy/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anushreepandeyy" height="30" width="40" /></a>
+
+<a href="https://leetcode.com/u/anushreepandeyy/" target="blank"><img align="center" src="https://raw.githubusercontent.com/anushreepandeyy/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="grajan408" height="30" width="40" /></a>
+
 </p>
 
 <h3 align="left">Languages and Tools:</h3>

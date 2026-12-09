@@ -7,7 +7,7 @@ I'm a passionate developer from India who enjoys building applications, explorin
 
 - 📱 Focused on **App Development**
 - ☕ Practicing **Data Structures & Algorithms in Java**
-- 🌱 Currently exploring **Machine Learning**
+- 🌱 Currently exploring **AI & Machine Learning**
 - 💡 Interested in building real-world applications.
 - 🎯 Always curious to learn, build, and grow as a developer.
 
